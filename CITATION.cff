@@ -1,0 +1,57 @@
+cff-version: 1.2.0
+title: >-
+  From Vulnerability to Control — Active Directory Attack-Path
+  Analysis on the GOAD Lab
+message: >-
+  If you reference this work, please cite it using the
+  metadata in this file.
+type: dataset
+abstract: >-
+  A documented, authorized penetration test against the GOAD
+  (Game of Active Directory) lab, conducted as a graduation
+  thesis in an isolated host-only network. The engagement chains
+  reconnaissance, AS-REP roasting, Kerberoasting, constrained-
+  delegation abuse, MSSQL command execution, DCSync and Golden
+  Ticket persistence to reach Domain Admin on a child domain via
+  three independent paths, and demonstrates post-compromise
+  capabilities. 41 findings are recorded, each mapped to a
+  Windows detection signal and a mitigation, together with the
+  hardening controls that successfully blocked the forest-root
+  (ESC8) chain. Delivered as a report, seven per-phase manifests,
+  122 screenshots, 61 command logs and all loot artifacts.
+
+# TODO: confirm author details and add any co-authors before publishing.
+authors:
+  - given-names: Ahmad
+    family-names: Al-Ahmad
+    affiliation: Al-Jazeera Private University
+    # email: your.email@example.com
+    # orcid: 'https://orcid.org/0000-0000-0000-0000'
+
+# TODO: set to your actual repository URL once created.
+repository-code: 'https://github.com/Obsidian-Strike/active-directory-kill-chain'
+url: 'https://github.com/Obsidian-Strike/active-directory-kill-chain'
+
+keywords:
+  - active-directory
+  - penetration-testing
+  - GOAD
+  - red-team
+  - kerberos
+  - kerberoasting
+  - as-rep-roasting
+  - constrained-delegation
+  - dcsync
+  - golden-ticket
+  - AD-CS
+  - ESC8
+  - bloodhound
+  - impacket
+  - mitre-attack
+  - PTES
+  - offensive-security
+  - blue-team
+
+license: CC-BY-NC-ND-4.0
+date-released: '2026-06-28'
+version: '1.0.0'
