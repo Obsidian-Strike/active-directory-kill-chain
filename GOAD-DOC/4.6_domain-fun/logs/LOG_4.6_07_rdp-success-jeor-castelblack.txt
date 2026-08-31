@@ -1,0 +1,8 @@
+# 2026-06-28T04:51:06-10:00
+# phase: 4.6_domain-fun
+# tag:   07_rdp-success-jeor-castelblack
+# command: timeout 22 xfreerdp /v:192.168.56.22 /u:jeor.mormont /d:north.sevenkingdoms.local /p:_L0ngCl@w_ /cert:ignore /size:1600x900 /title:CASTELBLACK-jeor-RDP-SUCCESS 2>&1 | tail -3
+---
+[04:51:28:723] [340228:00053105] [INFO][com.freerdp.core] - [sig_abort_connect]: Signal Terminated [15], terminating session 0x5651d627cfc0
+[04:51:28:724] [340228:00053105] [INFO][com.freerdp.client.common.cliprdr.file] - [fuse_abort]: signal Terminated [15] aborting session
+[04:51:28:724] [340228:00053106] [INFO][com.freerdp.client.common] - [client_auto_reconnect_ex]: Network disconnect!

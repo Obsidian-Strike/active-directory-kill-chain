@@ -1,0 +1,7 @@
+Administrator
+joffrey.baratheon
+robert.baratheon
+jaime.lannister
+cersei.lannister
+tywin.lannister
+stannis.baratheon

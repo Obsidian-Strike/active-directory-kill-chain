@@ -1,0 +1,30 @@
+# 2026-06-27T05:38:40-10:00
+# phase: 4.1_recon-enumeration
+# tag:   15_kerbrute-userenum-north
+# command: kerbrute userenum --dc 192.168.56.11 -d north.sevenkingdoms.local /home/kali/Desktop/GOAD-DOC/4.1_recon-enumeration/_wordlists/goad_users.txt
+---
+
+    __             __               __     
+   / /_____  _____/ /_  _______  __/ /____ 
+  / //_/ _ \/ ___/ __ \/ ___/ / / / __/ _ \
+ / ,< /  __/ /  / /_/ / /  / /_/ / /_/  __/
+/_/|_|\___/_/  /_.___/_/   \__,_/\__/\___/                                        
+
+Version: v1.0.3 (9dad6e1) - 06/27/26 - Ronnie Flathers @ropnop
+
+2026/06/27 05:38:40 >  Using KDC(s):[0m
+2026/06/27 05:38:40 >  	192.168.56.11:88
+[0m
+[32m2026/06/27 05:38:40 >  [+] VALID USERNAME:	 Administrator@north.sevenkingdoms.local[0m
+[32m2026/06/27 05:38:40 >  [+] VALID USERNAME:	 administrator@north.sevenkingdoms.local[0m
+[32m2026/06/27 05:38:40 >  [+] VALID USERNAME:	 catelyn.stark@north.sevenkingdoms.local[0m
+[32m2026/06/27 05:38:40 >  [+] VALID USERNAME:	 eddard.stark@north.sevenkingdoms.local[0m
+[32m2026/06/27 05:38:40 >  [+] VALID USERNAME:	 robb.stark@north.sevenkingdoms.local[0m
+[32m2026/06/27 05:38:40 >  [+] VALID USERNAME:	 sansa.stark@north.sevenkingdoms.local[0m
+[32m2026/06/27 05:38:40 >  [+] VALID USERNAME:	 arya.stark@north.sevenkingdoms.local[0m
+[32m2026/06/27 05:38:40 >  [+] VALID USERNAME:	 jon.snow@north.sevenkingdoms.local[0m
+[32m2026/06/27 05:38:40 >  [+] VALID USERNAME:	 samwell.tarly@north.sevenkingdoms.local[0m
+[32m2026/06/27 05:38:40 >  [+] VALID USERNAME:	 hodor@north.sevenkingdoms.local[0m
+[32m2026/06/27 05:38:40 >  [+] VALID USERNAME:	 brandon.stark@north.sevenkingdoms.local[0m
+[32m2026/06/27 05:38:40 >  [+] VALID USERNAME:	 sql_svc@north.sevenkingdoms.local[0m
+2026/06/27 05:38:40 >  Done! Tested 49 usernames (12 valid) in 0.014 seconds[0m

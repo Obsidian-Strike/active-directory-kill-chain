@@ -1,0 +1,8 @@
+# 2026-06-28T04:16:52-10:00
+# phase: 4.1_recon-enumeration
+# tag:   11_nxc-smb-ridbrute
+# command: nxc smb 192.168.56.10 -u '' -p '' --rid-brute 2000
+---
+SMB                      192.168.56.10   445    KINGSLANDING     [*] Windows 10 / Server 2019 Build 17763 x64 (name:KINGSLANDING) (domain:sevenkingdoms.local) (signing:True) (SMBv1:None) (Null Auth:True)
+SMB                      192.168.56.10   445    KINGSLANDING     [+] sevenkingdoms.local\:
+SMB                      192.168.56.10   445    KINGSLANDING     [-] Error connecting: LSAD SessionError: code: 0xc0000022 - STATUS_ACCESS_DENIED - {Access Denied} A process has requested access to an object but has not been granted those access rights.

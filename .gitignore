@@ -1,0 +1,46 @@
+# ═══════════════════════════════════════════════════════════════
+# Screen recordings — NOT published (retained offline for the
+# committee). ~7 GB of 1080p HEVC. Blocked here as a safety net.
+# ═══════════════════════════════════════════════════════════════
+*.mp4
+*.mkv
+*.webm
+*.mov
+*.avi
+videos/
+**/videos/
+
+# ═══════════════════════════════════════════════════════════════
+# Real operator identity — the lab was run under a real Linux
+# account; paths were sanitized to /home/kali. Block anything
+# that could reintroduce the real username or host.
+# ═══════════════════════════════════════════════════════════════
+*_raw.log
+raw_logs/
+.bash_history
+.zsh_history
+
+# ═══════════════════════════════════════════════════════════════
+# Never commit real secrets. Everything under _loot/ in THIS repo
+# is GOAD public-lab data and is committed deliberately, but block
+# stray key material that could be added later by accident.
+# ═══════════════════════════════════════════════════════════════
+*.pem
+*.key
+id_rsa*
+id_ed25519*
+*.kirbi
+*.ccache
+.env
+
+# ═══════════════════════════════════════════════════════════════
+# OS / editor noise
+# ═══════════════════════════════════════════════════════════════
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+*~
+__pycache__/

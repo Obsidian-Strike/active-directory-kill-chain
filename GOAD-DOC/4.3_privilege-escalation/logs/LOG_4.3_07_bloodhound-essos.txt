@@ -1,0 +1,24 @@
+# 2026-06-27T07:29:20-10:00
+# phase: 4.3_privilege-escalation
+# tag:   07_bloodhound-essos
+# command: bloodhound-python -u missandei -p fr3edom -d essos.local -ns 192.168.56.12 -c All --zip
+---
+INFO: BloodHound.py for BloodHound LEGACY (BloodHound 4.2 and 4.3)
+INFO: Found AD domain: essos.local
+INFO: Getting TGT for user
+INFO: Connecting to LDAP server: meereen.essos.local
+INFO: Found 1 domains
+INFO: Found 1 domains in the forest
+INFO: Found 2 computers
+INFO: Connecting to LDAP server: meereen.essos.local
+INFO: Found 14 users
+INFO: Found 60 groups
+INFO: Found 3 gpos
+INFO: Found 2 ous
+INFO: Found 19 containers
+INFO: Found 1 trusts
+INFO: Starting computer enumeration with 10 workers
+INFO: Querying computer: braavos.essos.local
+INFO: Querying computer: meereen.essos.local
+INFO: Done in 00M 01S
+INFO: Compressing output into 20260627072922_bloodhound.zip

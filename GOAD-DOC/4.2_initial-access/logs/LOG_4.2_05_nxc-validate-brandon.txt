@@ -1,0 +1,16 @@
+# 2026-06-27T05:53:15-10:00
+# phase: 4.2_initial-access
+# tag:   05_nxc-validate-brandon
+# command: nxc smb 192.168.56.0/24 -u brandon.stark -p iseedeadpeople -d north.sevenkingdoms.local
+---
+SMB                      192.168.56.12   445    MEEREEN          [*] Windows Server 2016 Standard Evaluation 14393 x64 (name:MEEREEN) (domain:essos.local) (signing:True) (SMBv1:True) (Null Auth:True)
+SMB                      192.168.56.10   445    KINGSLANDING     [*] Windows 10 / Server 2019 Build 17763 x64 (name:KINGSLANDING) (domain:sevenkingdoms.local) (signing:True) (SMBv1:None) (Null Auth:True)
+SMB                      192.168.56.23   445    BRAAVOS          [*] Windows Server 2016 Standard Evaluation 14393 x64 (name:BRAAVOS) (domain:essos.local) (signing:False) (SMBv1:True)
+SMB                      192.168.56.11   445    WINTERFELL       [*] Windows 10 / Server 2019 Build 17763 x64 (name:WINTERFELL) (domain:north.sevenkingdoms.local) (signing:True) (SMBv1:None) (Null Auth:True)
+SMB                      192.168.56.22   445    CASTELBLACK      [*] Windows 10 / Server 2019 Build 17763 x64 (name:CASTELBLACK) (domain:north.sevenkingdoms.local) (signing:False) (SMBv1:None)
+SMB                      192.168.56.12   445    MEEREEN          [+] north.sevenkingdoms.local\brandon.stark:iseedeadpeople
+SMB                      192.168.56.10   445    KINGSLANDING     [+] north.sevenkingdoms.local\brandon.stark:iseedeadpeople
+SMB                      192.168.56.23   445    BRAAVOS          [+] north.sevenkingdoms.local\brandon.stark:iseedeadpeople
+SMB                      192.168.56.11   445    WINTERFELL       [+] north.sevenkingdoms.local\brandon.stark:iseedeadpeople
+SMB                      192.168.56.22   445    CASTELBLACK      [+] north.sevenkingdoms.local\brandon.stark:iseedeadpeople
+Running nxc against 256 targets ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 100% 0:00:00

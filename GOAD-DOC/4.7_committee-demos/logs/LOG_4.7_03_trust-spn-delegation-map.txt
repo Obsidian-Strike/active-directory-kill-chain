@@ -1,0 +1,82 @@
+# 2026-06-28T05:06:47-10:00
+# phase: 4.7_committee-demos
+# tag:   03_trust-spn-delegation-map
+# command: bash /home/kali/Desktop/GOAD-DOC/4.7_committee-demos/_helpers/trust_spn_deleg.sh
+---
+                                        
+[0;34mEvil-WinRM shell v3.9[0m
+                                        
+[0;1;33mWarning: Remote path completions is disabled due to ruby limitation: undefined method `quoting_detection_proc' for module Reline[0m
+                                        
+[0;35mData: For more information, check Evil-WinRM GitHub: https://github.com/Hackplayers/evil-winrm#Remote-path-completion[0m
+                                        
+[0;34mInfo: Establishing connection to remote endpoint[0m
+[0;31m*Evil-WinRM*[0m[0;1;33m PS [0mC:\Users\administrator\Documents> [?25l[1G[K[1G[0m[0;31m*Evil-WinRM*[0m[0;1;33m PS [0mC:\Users\administrator\Documents> [0m[?25h[51G[?25l[1G[K[?25h[1G[0;31m*Evil-WinRM*[0m[0;1;33m PS [0mC:\Users\administrator\Documents> Import-Module ActiveDirectory
+[1G[0;31m*Evil-WinRM*[0m[0;1;33m PS [0mC:\Users\administrator\Documents> [?25l[1G[K[1G[0m[0;31m*Evil-WinRM*[0m[0;1;33m PS [0mC:\Users\administrator\Documents> [0m[?25h[51G[?25l[1G[K[?25h[1G[0;31m*Evil-WinRM*[0m[0;1;33m PS [0mC:\Users\administrator\Documents> Write-Host "[*] === Trust relationships (Get-ADTrust) ==="
+[1G[*] === Trust relationships (Get-ADTrust) ===
+[0;31m*Evil-WinRM*[0m[0;1;33m PS [0mC:\Users\administrator\Documents> [?25l[1G[K[1G[0m[0;31m*Evil-WinRM*[0m[0;1;33m PS [0mC:\Users\administrator\Documents> [0m[?25h[51G[?25l[1G[K[?25h[1G[0;31m*Evil-WinRM*[0m[0;1;33m PS [0mC:\Users\administrator\Documents> Get-ADTrust -Filter * | Select Name, Source, Target, Direction, TrustType | Format-Table -AutoSize
+[1G
+Name                Source                             Target                  Direction TrustType
+----                ------                             ------                  --------- ---------
+sevenkingdoms.local DC=north,DC=sevenkingdoms,DC=local sevenkingdoms.local BiDirectional   Uplevel
+
+
+[0;31m*Evil-WinRM*[0m[0;1;33m PS [0mC:\Users\administrator\Documents> [?25l[1G[K[1G[0m[0;31m*Evil-WinRM*[0m[0;1;33m PS [0mC:\Users\administrator\Documents> [0m[?25h[51G[?25l[1G[K[?25h[1G[0;31m*Evil-WinRM*[0m[0;1;33m PS [0mC:\Users\administrator\Documents> Write-Host ""
+[1G
+[0;31m*Evil-WinRM*[0m[0;1;33m PS [0mC:\Users\administrator\Documents> [?25l[1G[K[1G[0m[0;31m*Evil-WinRM*[0m[0;1;33m PS [0mC:\Users\administrator\Documents> [0m[?25h[51G[?25l[1G[K[?25h[1G[0;31m*Evil-WinRM*[0m[0;1;33m PS [0mC:\Users\administrator\Documents> Write-Host "[*] === Trust relationships (nltest /domain_trusts /v) ==="
+[1G[*] === Trust relationships (nltest /domain_trusts /v) ===
+[0;31m*Evil-WinRM*[0m[0;1;33m PS [0mC:\Users\administrator\Documents> [?25l[1G[K[1G[0m[0;31m*Evil-WinRM*[0m[0;1;33m PS [0mC:\Users\administrator\Documents> [0m[?25h[51G[?25l[1G[K[?25h[1G[0;31m*Evil-WinRM*[0m[0;1;33m PS [0mC:\Users\administrator\Documents> nltest /domain_trusts /v
+[1GList of domain trusts:
+    0: SEVENKINGDOMS sevenkingdoms.local (NT 5) (Forest Tree Root) (Direct Outbound) (Direct Inbound) ( Attr: withinforest )
+       Dom Guid: 478cd2d9-b393-4a1f-9a12-db15a0e267d4
+       Dom Sid: S-1-5-21-723248881-2498680320-1357066216
+    1: NORTH north.sevenkingdoms.local (NT 5) (Forest: 0) (Primary Domain) (Native)
+       Dom Guid: 75f8ac9a-be2e-4bfc-b6fe-d32da6b0b45a
+       Dom Sid: S-1-5-21-2648366939-841723541-3206940303
+The command completed successfully
+[0;31m*Evil-WinRM*[0m[0;1;33m PS [0mC:\Users\administrator\Documents> [?25l[1G[K[1G[0m[0;31m*Evil-WinRM*[0m[0;1;33m PS [0mC:\Users\administrator\Documents> [0m[?25h[51G[?25l[1G[K[?25h[1G[0;31m*Evil-WinRM*[0m[0;1;33m PS [0mC:\Users\administrator\Documents> Write-Host ""
+[1G
+[0;31m*Evil-WinRM*[0m[0;1;33m PS [0mC:\Users\administrator\Documents> [?25l[1G[K[1G[0m[0;31m*Evil-WinRM*[0m[0;1;33m PS [0mC:\Users\administrator\Documents> [0m[?25h[51G[?25l[1G[K[?25h[1G[0;31m*Evil-WinRM*[0m[0;1;33m PS [0mC:\Users\administrator\Documents> Write-Host "[*] === All accounts with an SPN (servicePrincipalName attribute set) ==="
+[1G[*] === All accounts with an SPN (servicePrincipalName attribute set) ===
+[0;31m*Evil-WinRM*[0m[0;1;33m PS [0mC:\Users\administrator\Documents> [?25l[1G[K[1G[0m[0;31m*Evil-WinRM*[0m[0;1;33m PS [0mC:\Users\administrator\Documents> [0m[?25h[51G[?25l[1G[K[?25h[1G[0;31m*Evil-WinRM*[0m[0;1;33m PS [0mC:\Users\administrator\Documents> Get-ADObject -Filter {servicePrincipalName -like "*"} -Properties servicePrincipalName |
+[1GThe term 'if' is not recognized as the name of a cmdlet, function, script file, or operable program. Check the spelling of the name, or if a path was included, verify that the path is correct and try again.
+At line:2 char:1
++ if (!$?) { if($LASTEXITCODE) { exit $LASTEXITCODE } else { exit 1 } }
++ ~~
+    + CategoryInfo          : ObjectNotFound: (if:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+[0;31m*Evil-WinRM*[0m[0;1;33m PS [0mC:\Users\administrator\Documents> [?25l[1G[K[1G[0m[0;31m*Evil-WinRM*[0m[0;1;33m PS [0mC:\Users\administrator\Documents> [0m[?25h[51G[?25l[1G[K[?25h[1G[0;31m*Evil-WinRM*[0m[0;1;33m PS [0mC:\Users\administrator\Documents>   Select Name, @{N='SPNs';E={($_.servicePrincipalName) -join ' ; '}} | Format-Table -Wrap -AutoSize
+[1G[0;31m*Evil-WinRM*[0m[0;1;33m PS [0mC:\Users\administrator\Documents> [?25l[1G[K[1G[0m[0;31m*Evil-WinRM*[0m[0;1;33m PS [0mC:\Users\administrator\Documents> [0m[?25h[51G[?25l[1G[K[?25h[1G[0;31m*Evil-WinRM*[0m[0;1;33m PS [0mC:\Users\administrator\Documents> Write-Host ""
+[1G
+[0;31m*Evil-WinRM*[0m[0;1;33m PS [0mC:\Users\administrator\Documents> [?25l[1G[K[1G[0m[0;31m*Evil-WinRM*[0m[0;1;33m PS [0mC:\Users\administrator\Documents> [0m[?25h[51G[?25l[1G[K[?25h[1G[0;31m*Evil-WinRM*[0m[0;1;33m PS [0mC:\Users\administrator\Documents> Write-Host "[*] === Unconstrained delegation accounts (TRUSTED_FOR_DELEGATION) ==="
+[1G[*] === Unconstrained delegation accounts (TRUSTED_FOR_DELEGATION) ===
+[0;31m*Evil-WinRM*[0m[0;1;33m PS [0mC:\Users\administrator\Documents> [?25l[1G[K[1G[0m[0;31m*Evil-WinRM*[0m[0;1;33m PS [0mC:\Users\administrator\Documents> [0m[?25h[51G[?25l[1G[K[?25h[1G[0;31m*Evil-WinRM*[0m[0;1;33m PS [0mC:\Users\administrator\Documents> Get-ADObject -LDAPFilter "(userAccountControl:1.2.840.113556.1.4.803:=524288)" -Properties userAccountControl |
+[1GThe term 'if' is not recognized as the name of a cmdlet, function, script file, or operable program. Check the spelling of the name, or if a path was included, verify that the path is correct and try again.
+At line:2 char:1
++ if (!$?) { if($LASTEXITCODE) { exit $LASTEXITCODE } else { exit 1 } }
++ ~~
+    + CategoryInfo          : ObjectNotFound: (if:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+[0;31m*Evil-WinRM*[0m[0;1;33m PS [0mC:\Users\administrator\Documents> [?25l[1G[K[1G[0m[0;31m*Evil-WinRM*[0m[0;1;33m PS [0mC:\Users\administrator\Documents> [0m[?25h[51G[?25l[1G[K[?25h[1G[0;31m*Evil-WinRM*[0m[0;1;33m PS [0mC:\Users\administrator\Documents>   Select Name, ObjectClass | Format-Table -AutoSize
+[1G[0;31m*Evil-WinRM*[0m[0;1;33m PS [0mC:\Users\administrator\Documents> [?25l[1G[K[1G[0m[0;31m*Evil-WinRM*[0m[0;1;33m PS [0mC:\Users\administrator\Documents> [0m[?25h[51G[?25l[1G[K[?25h[1G[0;31m*Evil-WinRM*[0m[0;1;33m PS [0mC:\Users\administrator\Documents> Write-Host ""
+[1G
+[0;31m*Evil-WinRM*[0m[0;1;33m PS [0mC:\Users\administrator\Documents> [?25l[1G[K[1G[0m[0;31m*Evil-WinRM*[0m[0;1;33m PS [0mC:\Users\administrator\Documents> [0m[?25h[51G[?25l[1G[K[?25h[1G[0;31m*Evil-WinRM*[0m[0;1;33m PS [0mC:\Users\administrator\Documents> Write-Host "[*] === Constrained delegation accounts (msDS-AllowedToDelegateTo set) ==="
+[1G[*] === Constrained delegation accounts (msDS-AllowedToDelegateTo set) ===
+[0;31m*Evil-WinRM*[0m[0;1;33m PS [0mC:\Users\administrator\Documents> [?25l[1G[K[1G[0m[0;31m*Evil-WinRM*[0m[0;1;33m PS [0mC:\Users\administrator\Documents> [0m[?25h[51G[?25l[1G[K[?25h[1G[0;31m*Evil-WinRM*[0m[0;1;33m PS [0mC:\Users\administrator\Documents> Get-ADObject -LDAPFilter "(msDS-AllowedToDelegateTo=*)" -Properties msDS-AllowedToDelegateTo, userAccountControl |
+[1GThe term 'if' is not recognized as the name of a cmdlet, function, script file, or operable program. Check the spelling of the name, or if a path was included, verify that the path is correct and try again.
+At line:2 char:1
++ if (!$?) { if($LASTEXITCODE) { exit $LASTEXITCODE } else { exit 1 } }
++ ~~
+    + CategoryInfo          : ObjectNotFound: (if:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+[0;31m*Evil-WinRM*[0m[0;1;33m PS [0mC:\Users\administrator\Documents> [?25l[1G[K[1G[0m[0;31m*Evil-WinRM*[0m[0;1;33m PS [0mC:\Users\administrator\Documents> [0m[?25h[51G[?25l[1G[K[?25h[1G[0;31m*Evil-WinRM*[0m[0;1;33m PS [0mC:\Users\administrator\Documents>   Select Name, @{N='AllowedToDelegateTo';E={($_.'msDS-AllowedToDelegateTo') -join ' ; '}}, @{N='ProtocolTransition';E={($_.userAccountControl -band 16777216) -ne 0}} |
+[1GThe term 'if' is not recognized as the name of a cmdlet, function, script file, or operable program. Check the spelling of the name, or if a path was included, verify that the path is correct and try again.
+At line:2 char:1
++ if (!$?) { if($LASTEXITCODE) { exit $LASTEXITCODE } else { exit 1 } }
++ ~~
+    + CategoryInfo          : ObjectNotFound: (if:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+[0;31m*Evil-WinRM*[0m[0;1;33m PS [0mC:\Users\administrator\Documents> [?25l[1G[K[1G[0m[0;31m*Evil-WinRM*[0m[0;1;33m PS [0mC:\Users\administrator\Documents> [0m[?25h[51G[?25l[1G[K[?25h[1G[0;31m*Evil-WinRM*[0m[0;1;33m PS [0mC:\Users\administrator\Documents>   Format-Table -Wrap -AutoSize 
+[1G[0;31m*Evil-WinRM*[0m[0;1;33m PS [0mC:\Users\administrator\Documents> [?25l[1G[K[1G[0m[0;31m*Evil-WinRM*[0m[0;1;33m PS [0mC:\Users\administrator\Documents> [0m[?25h[51G[?25l[1G[K[?25h[1G[0;31m*Evil-WinRM*[0m[0;1;33m PS [0mC:\Users\administrator\Documents> exit
+[1G                                        
+[0;34mInfo: Exiting with code 0[0m

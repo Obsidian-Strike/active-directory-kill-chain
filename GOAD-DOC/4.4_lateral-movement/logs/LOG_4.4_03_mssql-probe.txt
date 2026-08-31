@@ -1,0 +1,25 @@
+# 2026-06-27T10:10:41-10:00
+# phase: 4.4_lateral-movement
+# tag:   03_mssql-probe
+# command: bash /home/kali/Desktop/GOAD-DOC/4.4_lateral-movement/_helpers/mssql_probe.sh
+---
+
+==================  brandon.stark @ north.sevenkingdoms.local  ==================
+MSSQL                    192.168.56.22   1433   CASTELBLACK      [*] Windows 10 / Server 2019 Build 17763 (name:CASTELBLACK) (domain:north.sevenkingdoms.local) (EncryptionReq:False)
+MSSQL                    192.168.56.22   1433   CASTELBLACK      [+] north.sevenkingdoms.local\brandon.stark:iseedeadpeople
+MSSQL                    192.168.56.23   1433   BRAAVOS          [*] Windows 10 / Server 2016 Build 14393 (name:BRAAVOS) (domain:essos.local) (EncryptionReq:False)
+MSSQL                    192.168.56.23   1433   BRAAVOS          [+] north.sevenkingdoms.local\brandon.stark:iseedeadpeople
+
+==================  jon.snow @ north.sevenkingdoms.local  ==================
+MSSQL                    192.168.56.22   1433   CASTELBLACK      [*] Windows 10 / Server 2019 Build 17763 (name:CASTELBLACK) (domain:north.sevenkingdoms.local) (EncryptionReq:False)
+MSSQL                    192.168.56.22   1433   CASTELBLACK      [+] north.sevenkingdoms.local\jon.snow:iknownothing (Pwn3d!)
+MSSQL                    192.168.56.23   1433   BRAAVOS          [*] Windows 10 / Server 2016 Build 14393 (name:BRAAVOS) (domain:essos.local) (EncryptionReq:False)
+MSSQL                    192.168.56.23   1433   BRAAVOS          [+] north.sevenkingdoms.local\jon.snow:iknownothing
+
+==================  missandei @ essos.local  ==================
+MSSQL                    192.168.56.22   1433   CASTELBLACK      [*] Windows 10 / Server 2019 Build 17763 (name:CASTELBLACK) (domain:north.sevenkingdoms.local) (EncryptionReq:False)
+MSSQL                    192.168.56.22   1433   CASTELBLACK      [+] essos.local\missandei:fr3edom
+MSSQL                    192.168.56.23   1433   BRAAVOS          [*] Windows 10 / Server 2016 Build 14393 (name:BRAAVOS) (domain:essos.local) (EncryptionReq:False)
+MSSQL                    192.168.56.23   1433   BRAAVOS          [+] essos.local\missandei:fr3edom
+
+[*] If any showed (Pwn3d!), try xp_cmdshell with that user.

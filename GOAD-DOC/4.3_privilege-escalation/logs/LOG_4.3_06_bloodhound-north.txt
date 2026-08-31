@@ -1,0 +1,27 @@
+# 2026-06-27T07:28:32-10:00
+# phase: 4.3_privilege-escalation
+# tag:   06_bloodhound-north
+# command: cd /home/kali/Desktop/GOAD-DOC/4.3_privilege-escalation/_bloodhound && bloodhound-python -u brandon.stark -p iseedeadpeople -d north.sevenkingdoms.local -ns 192.168.56.11 -c All --zip
+---
+INFO: BloodHound.py for BloodHound LEGACY (BloodHound 4.2 and 4.3)
+INFO: Found AD domain: north.sevenkingdoms.local
+WARNING: Could not find a global catalog server, assuming the primary DC has this role
+If this gives errors, either specify a hostname with -gc or disable gc resolution with --disable-autogc
+INFO: Getting TGT for user
+INFO: Connecting to LDAP server: winterfell.north.sevenkingdoms.local
+INFO: Found 1 domains
+INFO: Found 2 domains in the forest
+INFO: Found 2 computers
+INFO: Connecting to GC LDAP server: winterfell.north.sevenkingdoms.local
+INFO: Connecting to LDAP server: winterfell.north.sevenkingdoms.local
+INFO: Found 17 users
+INFO: Found 51 groups
+INFO: Found 3 gpos
+INFO: Found 1 ous
+INFO: Found 19 containers
+INFO: Found 1 trusts
+INFO: Starting computer enumeration with 10 workers
+INFO: Querying computer: castelblack.north.sevenkingdoms.local
+INFO: Querying computer: winterfell.north.sevenkingdoms.local
+INFO: Done in 00M 01S
+INFO: Compressing output into 20260627072833_bloodhound.zip

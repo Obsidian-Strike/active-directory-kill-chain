@@ -1,0 +1,37 @@
+# 2026-06-27T05:58:48-10:00
+# phase: 4.2_initial-access
+# tag:   10_brandon-shares
+# command: nxc smb 192.168.56.10-12 -u brandon.stark -p iseedeadpeople -d north.sevenkingdoms.local --shares
+---
+SMB                      192.168.56.11   445    WINTERFELL       [*] Windows 10 / Server 2019 Build 17763 x64 (name:WINTERFELL) (domain:north.sevenkingdoms.local) (signing:True) (SMBv1:None) (Null Auth:True)
+SMB                      192.168.56.12   445    MEEREEN          [*] Windows Server 2016 Standard Evaluation 14393 x64 (name:MEEREEN) (domain:essos.local) (signing:True) (SMBv1:True) (Null Auth:True)
+SMB                      192.168.56.10   445    KINGSLANDING     [*] Windows 10 / Server 2019 Build 17763 x64 (name:KINGSLANDING) (domain:sevenkingdoms.local) (signing:True) (SMBv1:None) (Null Auth:True)
+SMB                      192.168.56.11   445    WINTERFELL       [+] north.sevenkingdoms.local\brandon.stark:iseedeadpeople
+SMB                      192.168.56.12   445    MEEREEN          [+] north.sevenkingdoms.local\brandon.stark:iseedeadpeople
+SMB                      192.168.56.10   445    KINGSLANDING     [+] north.sevenkingdoms.local\brandon.stark:iseedeadpeople
+SMB                      192.168.56.11   445    WINTERFELL       [*] Enumerated shares
+SMB                      192.168.56.11   445    WINTERFELL       Share           Permissions     Remark
+SMB                      192.168.56.11   445    WINTERFELL       -----           -----------     ------
+SMB                      192.168.56.11   445    WINTERFELL       ADMIN$                          Remote Admin
+SMB                      192.168.56.11   445    WINTERFELL       C$                              Default share
+SMB                      192.168.56.11   445    WINTERFELL       IPC$            READ            Remote IPC
+SMB                      192.168.56.11   445    WINTERFELL       NETLOGON        READ            Logon server share
+SMB                      192.168.56.11   445    WINTERFELL       SYSVOL          READ            Logon server share
+SMB                      192.168.56.12   445    MEEREEN          [*] Enumerated shares
+SMB                      192.168.56.12   445    MEEREEN          Share           Permissions     Remark
+SMB                      192.168.56.12   445    MEEREEN          -----           -----------     ------
+SMB                      192.168.56.12   445    MEEREEN          ADMIN$                          Remote Admin
+SMB                      192.168.56.12   445    MEEREEN          C$                              Default share
+SMB                      192.168.56.12   445    MEEREEN          IPC$            READ            Remote IPC
+SMB                      192.168.56.12   445    MEEREEN          NETLOGON        READ            Logon server share
+SMB                      192.168.56.12   445    MEEREEN          SYSVOL          READ            Logon server share
+SMB                      192.168.56.10   445    KINGSLANDING     [*] Enumerated shares
+SMB                      192.168.56.10   445    KINGSLANDING     Share           Permissions     Remark
+SMB                      192.168.56.10   445    KINGSLANDING     -----           -----------     ------
+SMB                      192.168.56.10   445    KINGSLANDING     ADMIN$                          Remote Admin
+SMB                      192.168.56.10   445    KINGSLANDING     C$                              Default share
+SMB                      192.168.56.10   445    KINGSLANDING     CertEnroll      READ            Active Directory Certificate Services share
+SMB                      192.168.56.10   445    KINGSLANDING     IPC$            READ            Remote IPC
+SMB                      192.168.56.10   445    KINGSLANDING     NETLOGON        READ            Logon server share
+SMB                      192.168.56.10   445    KINGSLANDING     SYSVOL          READ            Logon server share
+Running nxc against 3 targets ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 100% 0:00:00

@@ -1,0 +1,145 @@
+# 2026-06-27T05:32:18-10:00
+# phase: 4.1_recon-enumeration
+# tag:   12_enum4linux-DC01
+# command: enum4linux-ng -A 192.168.56.10
+---
+[92mENUM4LINUX - next generation (v1.3.10)[0m
+
+ ==========================
+|    Target Information    |
+ ==========================
+[94m[*] Target ........... 192.168.56.10[0m
+[94m[*] Username ......... ''[0m
+[94m[*] Random Username .. 'kremhvhg'[0m
+[94m[*] Password ......... ''[0m
+[94m[*] Timeout .......... 10 second(s)[0m
+
+ ======================================
+|    Listener Scan on 192.168.56.10    |
+ ======================================
+[94m[*] Checking LDAP[0m
+[92m[+] LDAP is accessible on 389/tcp[0m
+[94m[*] Checking LDAPS[0m
+[92m[+] LDAPS is accessible on 636/tcp[0m
+[94m[*] Checking SMB[0m
+[92m[+] SMB is accessible on 445/tcp[0m
+[94m[*] Checking SMB over NetBIOS[0m
+[92m[+] SMB over NetBIOS is accessible on 139/tcp[0m
+
+ =====================================================
+|    Domain Information via LDAP for 192.168.56.10    |
+ =====================================================
+[94m[*] Trying LDAP[0m
+[92m[+] Appears to be root/parent DC[0m
+[92m[+] Long domain name is: sevenkingdoms.local[0m
+
+ ============================================================
+|    NetBIOS Names and Workgroup/Domain for 192.168.56.10    |
+ ============================================================
+[92m[+] Got domain/workgroup name: SEVENKINGDOMS[0m
+[92m[+] Full NetBIOS names information:
+- KINGSLANDING    <00> -         B <ACTIVE>  Workstation Service
+- SEVENKINGDOMS   <00> - <GROUP> B <ACTIVE>  Domain/Workgroup Name
+- SEVENKINGDOMS   <1c> - <GROUP> B <ACTIVE>  Domain Controllers
+- KINGSLANDING    <20> -         B <ACTIVE>  File Server Service
+- SEVENKINGDOMS   <1b> -         B <ACTIVE>  Domain Master Browser
+- MAC Address = 08-00-27-84-A6-37[0m
+
+ ==========================================
+|    SMB Dialect Check on 192.168.56.10    |
+ ==========================================
+[94m[*] Trying on 445/tcp[0m
+[92m[+] Supported dialects and settings:
+Supported dialects:
+  SMB 1.0: false
+  SMB 2.0.2: true
+  SMB 2.1: true
+  SMB 3.0: true
+  SMB 3.1.1: true
+Preferred dialect: SMB 3.0
+SMB1 only: false
+SMB signing required: true[0m
+
+ ============================================================
+|    Domain Information via SMB session for 192.168.56.10    |
+ ============================================================
+[94m[*] Enumerating via unauthenticated SMB session on 445/tcp[0m
+[92m[+] Found domain information via SMB
+NetBIOS computer name: KINGSLANDING
+NetBIOS domain name: SEVENKINGDOMS
+DNS domain: sevenkingdoms.local
+FQDN: kingslanding.sevenkingdoms.local
+Derived membership: domain member
+Derived domain: SEVENKINGDOMS[0m
+
+ ==========================================
+|    RPC Session Check on 192.168.56.10    |
+ ==========================================
+[94m[*] Check for anonymous access (null session)[0m
+[92m[+] Server allows authentication via username '' and password ''[0m
+[94m[*] Check for guest access[0m
+[91m[-] Could not establish guest session: STATUS_LOGON_FAILURE[0m
+
+ ====================================================
+|    Domain Information via RPC for 192.168.56.10    |
+ ====================================================
+[92m[+] Domain: SEVENKINGDOMS[0m
+[92m[+] Domain SID: S-1-5-21-723248881-2498680320-1357066216[0m
+[92m[+] Membership: domain member[0m
+
+ ================================================
+|    OS Information via RPC for 192.168.56.10    |
+ ================================================
+[94m[*] Enumerating via unauthenticated SMB session on 445/tcp[0m
+[92m[+] Found OS information via SMB[0m
+[94m[*] Enumerating via 'srvinfo'[0m
+[91m[-] Could not get OS info via 'srvinfo': STATUS_ACCESS_DENIED[0m
+[92m[+] After merging OS information we have the following result:
+OS: Windows 10, Windows Server 2019, Windows Server 2016
+OS version: '10.0'
+OS release: '1809'
+OS build: '17763'
+Native OS: not supported
+Native LAN manager: not supported
+Platform id: null
+Server type: null
+Server type string: null[0m
+
+ ======================================
+|    Users via RPC on 192.168.56.10    |
+ ======================================
+[94m[*] Enumerating users via 'querydispinfo'[0m
+[91m[-] Could not find users via 'querydispinfo': STATUS_ACCESS_DENIED[0m
+[94m[*] Enumerating users via 'enumdomusers'[0m
+[91m[-] Could not find users via 'enumdomusers': STATUS_ACCESS_DENIED[0m
+
+ =======================================
+|    Groups via RPC on 192.168.56.10    |
+ =======================================
+[94m[*] Enumerating local groups[0m
+[91m[-] Could not get groups via 'enumalsgroups domain': STATUS_ACCESS_DENIED[0m
+[94m[*] Enumerating builtin groups[0m
+[91m[-] Could not get groups via 'enumalsgroups builtin': STATUS_ACCESS_DENIED[0m
+[94m[*] Enumerating domain groups[0m
+[91m[-] Could not get groups via 'enumdomgroups': STATUS_ACCESS_DENIED[0m
+
+ =======================================
+|    Shares via RPC on 192.168.56.10    |
+ =======================================
+[94m[*] Enumerating shares[0m
+[92m[+] Found 0 share(s) for user '' with password '', try a different user[0m
+
+ ==========================================
+|    Policies via RPC for 192.168.56.10    |
+ ==========================================
+[94m[*] Trying port 445/tcp[0m
+[91m[-] SMB connection error on port 445/tcp: STATUS_ACCESS_DENIED[0m
+[94m[*] Trying port 139/tcp[0m
+[91m[-] SMB connection error on port 139/tcp: session failed[0m
+
+ ==========================================
+|    Printers via RPC for 192.168.56.10    |
+ ==========================================
+[91m[-] Could not get printer info via 'enumprinters': STATUS_ACCESS_DENIED[0m
+
+Completed after 0.52 seconds

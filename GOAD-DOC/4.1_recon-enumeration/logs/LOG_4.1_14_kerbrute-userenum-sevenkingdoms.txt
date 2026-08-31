@@ -1,0 +1,26 @@
+# 2026-06-27T05:37:49-10:00
+# phase: 4.1_recon-enumeration
+# tag:   14_kerbrute-userenum-sevenkingdoms
+# command: kerbrute userenum --dc 192.168.56.10 -d sevenkingdoms.local /home/kali/Desktop/GOAD-DOC/4.1_recon-enumeration/_wordlists/goad_users.txt
+---
+
+    __             __               __     
+   / /_____  _____/ /_  _______  __/ /____ 
+  / //_/ _ \/ ___/ __ \/ ___/ / / / __/ _ \
+ / ,< /  __/ /  / /_/ / /  / /_/ / /_/  __/
+/_/|_|\___/_/  /_.___/_/   \__,_/\__/\___/                                        
+
+Version: v1.0.3 (9dad6e1) - 06/27/26 - Ronnie Flathers @ropnop
+
+2026/06/27 05:37:49 >  Using KDC(s):[0m
+2026/06/27 05:37:49 >  	192.168.56.10:88
+[0m
+[32m2026/06/27 05:37:49 >  [+] VALID USERNAME:	 joffrey.baratheon@sevenkingdoms.local[0m
+[32m2026/06/27 05:37:49 >  [+] VALID USERNAME:	 robert.baratheon@sevenkingdoms.local[0m
+[32m2026/06/27 05:37:49 >  [+] VALID USERNAME:	 Administrator@sevenkingdoms.local[0m
+[32m2026/06/27 05:37:49 >  [+] VALID USERNAME:	 administrator@sevenkingdoms.local[0m
+[32m2026/06/27 05:37:49 >  [+] VALID USERNAME:	 jaime.lannister@sevenkingdoms.local[0m
+[32m2026/06/27 05:37:49 >  [+] VALID USERNAME:	 cersei.lannister@sevenkingdoms.local[0m
+[32m2026/06/27 05:37:49 >  [+] VALID USERNAME:	 tywin.lannister@sevenkingdoms.local[0m
+[32m2026/06/27 05:37:49 >  [+] VALID USERNAME:	 stannis.baratheon@sevenkingdoms.local[0m
+2026/06/27 05:37:49 >  Done! Tested 49 usernames (8 valid) in 0.018 seconds[0m

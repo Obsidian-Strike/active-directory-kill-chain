@@ -1,0 +1,28 @@
+# 2026-06-27T05:21:01-10:00
+# phase: 4.1_recon-enumeration
+# tag:   05_svc-castelblack-SRV02
+# command: nmap -sV -O --top-ports=1000 -Pn 192.168.56.22
+---
+Starting Nmap 7.99 ( https://nmap.org ) at 2026-06-27 05:21 -1000
+Nmap scan report for castelblack.north.sevenkingdoms.local (192.168.56.22)
+Host is up (0.00019s latency).
+Not shown: 992 closed tcp ports (reset)
+PORT     STATE SERVICE       VERSION
+80/tcp   open  http          Microsoft IIS httpd 10.0
+135/tcp  open  msrpc         Microsoft Windows RPC
+139/tcp  open  netbios-ssn   Microsoft Windows netbios-ssn
+445/tcp  open  microsoft-ds?
+1433/tcp open  ms-sql-s      Microsoft SQL Server 2019 15.00.2000
+3389/tcp open  ms-wbt-server Microsoft Terminal Services
+5985/tcp open  http          Microsoft HTTPAPI httpd 2.0 (SSDP/UPnP)
+5986/tcp open  ssl/wsmans?
+MAC Address: 08:00:27:B3:3C:D2 (Oracle VirtualBox virtual NIC)
+Device type: general purpose
+Running: Microsoft Windows 2019
+OS CPE: cpe:/o:microsoft:windows_server_2019
+OS details: Microsoft Windows Server 2019
+Network Distance: 1 hop
+Service Info: OS: Windows; CPE: cpe:/o:microsoft:windows
+
+OS and Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+Nmap done: 1 IP address (1 host up) scanned in 56.45 seconds

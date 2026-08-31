@@ -1,0 +1,16 @@
+# 2026-06-27T05:54:02-10:00
+# phase: 4.2_initial-access
+# tag:   06_nxc-validate-missandei
+# command: nxc smb 192.168.56.0/24 -u missandei -p fr3edom -d essos.local
+---
+SMB                      192.168.56.23   445    BRAAVOS          [*] Windows Server 2016 Standard Evaluation 14393 x64 (name:BRAAVOS) (domain:essos.local) (signing:False) (SMBv1:True)
+SMB                      192.168.56.10   445    KINGSLANDING     [*] Windows 10 / Server 2019 Build 17763 x64 (name:KINGSLANDING) (domain:sevenkingdoms.local) (signing:True) (SMBv1:None) (Null Auth:True)
+SMB                      192.168.56.12   445    MEEREEN          [*] Windows Server 2016 Standard Evaluation 14393 x64 (name:MEEREEN) (domain:essos.local) (signing:True) (SMBv1:True) (Null Auth:True)
+SMB                      192.168.56.22   445    CASTELBLACK      [*] Windows 10 / Server 2019 Build 17763 x64 (name:CASTELBLACK) (domain:north.sevenkingdoms.local) (signing:False) (SMBv1:None)
+SMB                      192.168.56.11   445    WINTERFELL       [*] Windows 10 / Server 2019 Build 17763 x64 (name:WINTERFELL) (domain:north.sevenkingdoms.local) (signing:True) (SMBv1:None) (Null Auth:True)
+SMB                      192.168.56.23   445    BRAAVOS          [+] essos.local\missandei:fr3edom
+SMB                      192.168.56.10   445    KINGSLANDING     [+] essos.local\missandei:fr3edom
+SMB                      192.168.56.12   445    MEEREEN          [+] essos.local\missandei:fr3edom
+SMB                      192.168.56.22   445    CASTELBLACK      [+] essos.local\missandei:fr3edom
+SMB                      192.168.56.11   445    WINTERFELL       [+] essos.local\missandei:fr3edom
+Running nxc against 256 targets ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 100% 0:00:00

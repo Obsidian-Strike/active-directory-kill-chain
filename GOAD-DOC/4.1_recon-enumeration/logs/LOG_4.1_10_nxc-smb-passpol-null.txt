@@ -1,0 +1,7 @@
+# 2026-06-28T04:16:26-10:00
+# phase: 4.1_recon-enumeration
+# tag:   10_nxc-smb-passpol-null
+# command: nxc smb 192.168.56.10 -u '' -p '' --pass-pol
+---
+SMB                      192.168.56.10   445    KINGSLANDING     [*] Windows 10 / Server 2019 Build 17763 x64 (name:KINGSLANDING) (domain:sevenkingdoms.local) (signing:True) (SMBv1:None) (Null Auth:True)
+SMB                      192.168.56.10   445    KINGSLANDING     [+] sevenkingdoms.local\:

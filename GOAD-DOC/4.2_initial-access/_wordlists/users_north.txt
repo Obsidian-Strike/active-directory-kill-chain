@@ -1,0 +1,11 @@
+Administrator
+eddard.stark
+catelyn.stark
+robb.stark
+sansa.stark
+arya.stark
+brandon.stark
+jon.snow
+samwell.tarly
+hodor
+sql_svc

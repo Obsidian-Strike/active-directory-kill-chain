@@ -1,0 +1,22 @@
+# 2026-06-28T04:03:18-10:00
+# phase: 4.6_domain-fun
+# tag:   04_sysvol-scan
+# command: bash /home/kali/Desktop/GOAD-DOC/4.6_domain-fun/_helpers/sysvol_scan.sh
+---
+[*] Mirror SYSVOL via smbclient (Administrator PtH)
+getting file \north.sevenkingdoms.local\Policies\{DA6A2617-06E1-4A86-A3F7-8297F861F1B0}\GPT.INI of size 64 as north.sevenkingdoms.local/Policies/{DA6A2617-06E1-4A86-A3F7-8297F861F1B0}/GPT.INI (640000.0 KiloBytes/sec) (average 286.6 KiloBytes/sec)
+getting file \north.sevenkingdoms.local\Policies\{DA6A2617-06E1-4A86-A3F7-8297F861F1B0}\Machine\Registry.pol of size 200 as north.sevenkingdoms.local/Policies/{DA6A2617-06E1-4A86-A3F7-8297F861F1B0}/Machine/Registry.pol (97.7 KiloBytes/sec) (average 223.6 KiloBytes/sec)
+getting file \north.sevenkingdoms.local\Policies\{DA6A2617-06E1-4A86-A3F7-8297F861F1B0}\User\Registry.pol of size 202 as north.sevenkingdoms.local/Policies/{DA6A2617-06E1-4A86-A3F7-8297F861F1B0}/User/Registry.pol (197.2 KiloBytes/sec) (average 219.9 KiloBytes/sec)
+getting file \north.sevenkingdoms.local\Policies\{31B2F340-016D-11D2-945F-00C04FB984F9}\MACHINE\Microsoft\Windows NT\SecEdit\GptTmpl.inf of size 1192 as north.sevenkingdoms.local/Policies/{31B2F340-016D-11D2-945F-00C04FB984F9}/MACHINE/Microsoft/Windows NT/SecEdit/GptTmpl.inf (582.0 KiloBytes/sec) (average 300.3 KiloBytes/sec)
+getting file \north.sevenkingdoms.local\Policies\{6AC1786C-016F-11D2-945F-00C04fB984F9}\MACHINE\Microsoft\Windows NT\SecEdit\GptTmpl.inf of size 3764 as north.sevenkingdoms.local/Policies/{6AC1786C-016F-11D2-945F-00C04fB984F9}/MACHINE/Microsoft/Windows NT/SecEdit/GptTmpl.inf (3675.4 KiloBytes/sec) (average 637.9 KiloBytes/sec)
+
+[*] Files recovered:
+17
+
+[*] Hunt for GPP cpassword / hardcoded credentials:
+
+[*] Look at any .xml under Preferences/Groups/ (GPP Group Policy Preferences — classic):
+
+[*] Look at startup/logon scripts:
+/home/kali/Desktop/GOAD-DOC/4.6_domain-fun/_loot/sysvol/north.sevenkingdoms.local/scripts/script.ps1
+/home/kali/Desktop/GOAD-DOC/4.6_domain-fun/_loot/sysvol/north.sevenkingdoms.local/scripts/secret.ps1

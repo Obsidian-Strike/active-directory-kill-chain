@@ -1,0 +1,27 @@
+# 2026-06-27T05:02:24-10:00
+# phase: 4.1_recon-enumeration
+# tag:   01_host-discovery
+# command: nmap -sn 192.168.56.0/24
+---
+Starting Nmap 7.99 ( https://nmap.org ) at 2026-06-27 05:02 -1000
+Nmap scan report for kingslanding.sevenkingdoms.local (192.168.56.10)
+Host is up (0.00018s latency).
+MAC Address: 08:00:27:84:A6:37 (Oracle VirtualBox virtual NIC)
+Nmap scan report for winterfell.north.sevenkingdoms.local (192.168.56.11)
+Host is up (0.00016s latency).
+MAC Address: 08:00:27:51:84:1B (Oracle VirtualBox virtual NIC)
+Nmap scan report for meereen.essos.local (192.168.56.12)
+Host is up (0.00029s latency).
+MAC Address: 08:00:27:B3:28:D6 (Oracle VirtualBox virtual NIC)
+Nmap scan report for castelblack.north.sevenkingdoms.local (192.168.56.22)
+Host is up (0.00019s latency).
+MAC Address: 08:00:27:B3:3C:D2 (Oracle VirtualBox virtual NIC)
+Nmap scan report for braavos.essos.local (192.168.56.23)
+Host is up (0.0016s latency).
+MAC Address: 08:00:27:9A:81:5D (Oracle VirtualBox virtual NIC)
+Nmap scan report for 192.168.56.100
+Host is up (0.00059s latency).
+MAC Address: 08:00:27:FB:56:5A (Oracle VirtualBox virtual NIC)
+Nmap scan report for 192.168.56.1
+Host is up.
+Nmap done: 256 IP addresses (7 hosts up) scanned in 3.42 seconds

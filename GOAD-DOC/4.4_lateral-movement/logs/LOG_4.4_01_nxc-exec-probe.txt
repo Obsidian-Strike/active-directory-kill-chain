@@ -1,0 +1,41 @@
+# 2026-06-27T09:55:56-10:00
+# phase: 4.4_lateral-movement
+# tag:   01_nxc-exec-probe
+# command: bash /home/kali/Desktop/GOAD-DOC/4.4_lateral-movement/_helpers/exec_probe.sh
+---
+
+==================  brandon.stark @ north.sevenkingdoms.local  ==================
+SMB 192.168.56.23 445 BRAAVOS [*] (auth ok, no admin)
+SMB 192.168.56.12 445 MEEREEN [*] (auth ok, no admin)
+SMB 192.168.56.10 445 KINGSLANDING [*] (auth ok, no admin)
+SMB 192.168.56.22 445 CASTELBLACK [*] (auth ok, no admin)
+SMB 192.168.56.11 445 WINTERFELL [*] (auth ok, no admin)
+SMB 192.168.56.23 445 BRAAVOS [+] (auth ok, no admin)
+SMB 192.168.56.12 445 MEEREEN [+] (auth ok, no admin)
+SMB 192.168.56.10 445 KINGSLANDING [+] (auth ok, no admin)
+SMB 192.168.56.22 445 CASTELBLACK [+] (auth ok, no admin)
+SMB 192.168.56.11 445 WINTERFELL [+] (auth ok, no admin)
+
+==================  jon.snow @ north.sevenkingdoms.local  ==================
+SMB 192.168.56.12 445 MEEREEN [*] (auth ok, no admin)
+SMB 192.168.56.11 445 WINTERFELL [*] (auth ok, no admin)
+SMB 192.168.56.10 445 KINGSLANDING [*] (auth ok, no admin)
+SMB 192.168.56.23 445 BRAAVOS [*] (auth ok, no admin)
+SMB 192.168.56.22 445 CASTELBLACK [*] (auth ok, no admin)
+SMB 192.168.56.12 445 MEEREEN [+] (auth ok, no admin)
+SMB 192.168.56.11 445 WINTERFELL [+] (auth ok, no admin)
+SMB 192.168.56.10 445 KINGSLANDING [+] (auth ok, no admin)
+SMB 192.168.56.23 445 BRAAVOS [+] (auth ok, no admin)
+SMB 192.168.56.22 445 CASTELBLACK [+] (auth ok, no admin)
+
+==================  missandei @ essos.local  ==================
+SMB 192.168.56.12 445 MEEREEN [*] (auth ok, no admin)
+SMB 192.168.56.11 445 WINTERFELL [*] (auth ok, no admin)
+SMB 192.168.56.23 445 BRAAVOS [*] (auth ok, no admin)
+SMB 192.168.56.10 445 KINGSLANDING [*] (auth ok, no admin)
+SMB 192.168.56.22 445 CASTELBLACK [*] (auth ok, no admin)
+SMB 192.168.56.12 445 MEEREEN [+] (auth ok, no admin)
+SMB 192.168.56.11 445 WINTERFELL [+] (auth ok, no admin)
+SMB 192.168.56.23 445 BRAAVOS [+] (auth ok, no admin)
+SMB 192.168.56.10 445 KINGSLANDING [+] (auth ok, no admin)
+SMB 192.168.56.22 445 CASTELBLACK [+] (auth ok, no admin)

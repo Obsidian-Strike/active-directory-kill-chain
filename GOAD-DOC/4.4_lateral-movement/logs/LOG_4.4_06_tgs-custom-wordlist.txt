@@ -1,0 +1,38 @@
+# 2026-06-27T10:17:03-10:00
+# phase: 4.4_lateral-movement
+# tag:   06_tgs-custom-wordlist
+# command: hashcat -m 19700 --force /home/kali/Desktop/GOAD-DOC/4.3_privilege-escalation/_loot/tgs_all.txt /home/kali/Desktop/GOAD-DOC/4.4_lateral-movement/_wordlists/goad_passwords.txt && echo && echo '--- AES potfile ---' && hashcat -m 19700 --show /home/kali/Desktop/GOAD-DOC/4.3_privilege-escalation/_loot/tgs_all.txt 2>/dev/null | awk -F: '{print substr($0,1,80)"...:"$NF}' && echo && hashcat -m 13100 --force /home/kali/Desktop/GOAD-DOC/4.3_privilege-escalation/_loot/tgs_essos.txt /home/kali/Desktop/GOAD-DOC/4.4_lateral-movement/_wordlists/goad_passwords.txt && echo && hashcat -m 13100 --show /home/kali/Desktop/GOAD-DOC/4.3_privilege-escalation/_loot/tgs_essos.txt
+---
+hashcat (v7.1.2) starting
+
+You have enabled --force to bypass dangerous warnings and errors!
+This can hide serious problems and should only be done when debugging.
+Do not report hashcat issues encountered when using --force.
+
+Initializing bridges. Please be patient...Initialized bridgesInitializing backend runtimes. Please be patient...Initialized backend runtimesInitializing backend devices. Please be patient...Initialized backend devicesOpenCL API (OpenCL 3.0 PoCL 6.0+debian  Linux, None+Asserts, RELOC, SPIR-V, LLVM 18.1.8, SLEEF, DISTRO, POCL_DEBUG) - Platform #1 [The pocl project]
+====================================================================================================================================================
+* Device #01: cpu-haswell-AMD Ryzen 7 4800H with Radeon Graphics, 6680/13361 MB (2048 MB allocatable), 16MCU
+
+Minimum password length supported by kernel: 0
+Maximum password length supported by kernel: 256
+Minimum salt length supported by kernel: 0
+Maximum salt length supported by kernel: 256
+
+Counting lines in /home/kali/Desktop/GOAD-DOC/4.3_privilege-escalation/_loot/tgs_all.txt. Please be patient...Counted lines in /home/kali/Desktop/GOAD-DOC/4.3_privilege-escalation/_loot/tgs_all.txtParsing Hashes: 1/4 (25.00%)...Hashfile '/home/kali/Desktop/GOAD-DOC/4.3_privilege-escalation/_loot/tgs_all.txt' on line 4 ($krb5t...bf8c3c80c4eb3b1c8078877613abccb4): Separator unmatched
+Parsing Hashes: 3/4 (75.00%)...Sorting hashes. Please be patient...Sorted hashesRemoving duplicate hashes. Please be patient...Removed duplicate hashesSorting salts. Please be patient...Sorted saltsComparing hashes with potfile entries. Please be patient...Compared hashes with potfile entriesGenerating bitmap tables...Generated bitmap tablesHashes: 3 digests; 3 unique digests, 3 unique salts
+Bitmaps: 16 bits, 65536 entries, 0x0000ffff mask, 262144 bytes, 5/13 rotates
+Rules: 1
+
+Optimizers applied:
+* Zero-Byte
+* Not-Iterated
+* Slow-Hash-SIMD-LOOP
+
+Watchdog: Temperature abort trigger set to 90c
+
+INFO: Removed hash found as potfile entry.
+
+Initializing bridge salts. Please be patient...Initialized bridge saltsInitializing device kernels and memory. Please be patient...Initializing backend runtime for device #1. Please be patient...* Device #1: Not enough allocatable device memory or free host memory for mapping.
+
+Started: Sat Jun 27 10:17:03 2026
+Stopped: Sat Jun 27 10:17:05 2026
